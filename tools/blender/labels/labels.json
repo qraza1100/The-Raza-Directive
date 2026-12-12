@@ -1,0 +1,17 @@
+{
+  "_note": "Drafted by the local Ollama worker (qwen3.5:4b, labels/results.jsonl), reviewed and trimmed by hand.",
+  "hangar": {
+    "back_wall": "HANGAR 01",
+    "left_wall": "NO FLAMMABLES",
+    "right_wall": "PPE REQUIRED",
+    "right_wall_low": "WALKWAY CLEAR",
+    "extinguisher": "FIRE"
+  },
+  "radar": {
+    "knobs": ["RANGE", "GAIN", "FOCUS", "INTENS", "SWEEP", "CLUTTER"],
+    "switches": ["FILTER", "AMPLIFY", "ATTEN", "SILENCE", "MODE", "TRIGGER"],
+    "lamps": ["RUNNING", "ALERT", "STBY", "LOCK"],
+    "plate": "PPI SCOPE MK 4",
+    "warning": "RADIATION HAZARD"
+  }
+}

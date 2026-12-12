@@ -1,0 +1,24 @@
+bin/
+obj/
+.vs/
+*.user
+node_modules/
+dist/
+__pycache__/
+.claude/
+.vercel/
+
+# raw downloads (the fitted, slimmed copies live in wwwroot/assets)
+tools/downloads/
+# Blender intermediates (rebuilt by the scripts in tools/blender)
+tools/blender/build/
+# trailer working files: captured frames, assembled frames, audio render, logs
+tools/trailer/frames/
+tools/trailer/frames_test/
+tools/trailer/out_frames/
+tools/trailer/peek/
+tools/trailer/*.wav
+tools/trailer/*.log
+tools/trailer/edl.prev.json
+# rendered videos (exports/trailer-30s.mp4 is 75 MB; keep it out of git)
+exports/

@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "callsign": "RAZA",
+    "generated": "static",
+    "version": "1.0.0"
+  },
+  "identity": {
+    "name": "Syed Qaim Raza",
+    "title": "Full-Stack Software Developer",
+    "tagline": ".NET · Angular · Automation & Security",
+    "location": "Karachi, Pakistan",
+    "nationality": "Pakistani",
+    "phone": "+92 333-0600774",
+    "email": "Hr803349@gmail.com",
+    "links": {
+      "linkedin": "https://linkedin.com/in/syedqaimraza",
+      "github": "https://github.com/qraza1100"
+    }
+  },
+  "summary": "Full-stack software developer with 2+ years of experience building enterprise .NET applications, Angular front ends, and high-throughput automation systems. Led the migration of a 5,000+ line enterprise web application from ASP.NET 5 to .NET 9 and engineered Selenium-based data extraction pipelines for the IATA aviation portal. Shipped production e-commerce and client applications end to end, with hands-on application security testing experience (OWASP Top 10, Burp Suite, DAST).",
+  "stats": [
+    { "value": "2+", "label": "Years Building" },
+    { "value": "5,000+", "label": "Lines Migrated to .NET 9" },
+    { "value": "12+", "label": "Shipped Projects" },
+    { "value": "10", "label": "OWASP Top 10 Mapped" }
+  ],
+  "skills": [
+    {
+      "group": "Languages & Frameworks",
+      "items": ["C# (.NET 9)", "ASP.NET Core MVC", ".NET MAUI", "Python (FastAPI)", "TypeScript", "Angular 17/18", "Next.js", "Node.js", "C++ (Drogon)", "C (SDL3)", "PHP (Laravel)"]
+    },
+    {
+      "group": "Databases & Storage",
+      "items": ["PostgreSQL", "Neon Serverless", "MS SQL Server", "MySQL", "SQLAlchemy ORM", "AWS S3", "Backup & Integration"]
+    },
+    {
+      "group": "Cloud & DevOps",
+      "items": ["AWS EC2", "Microsoft Azure", "DigitalOcean", "Cloudflare Pages", "Vercel", "Heroku", "CI/CD", "REST API Design", "WebSockets", "Distributed Workers"]
+    },
+    {
+      "group": "Security & AppSec",
+      "items": ["Web App Pen Testing", "DAST", "OWASP Top 10", "Burp Suite", "OWASP ZAP", "OAuth2 / JWT", "Input Sanitization", "Encryption"]
+    },
+    {
+      "group": "Automation & Data",
+      "items": ["Selenium Web Scraping", "Data Pipelines", "Shell Scripting", "Task Automation", "Command & Control Dashboards"]
+    },
+    {
+      "group": "Tools & Practice",
+      "items": ["Git / GitHub", "Figma", "Adobe XD", "Agile / Scrum", "Cross-functional Collaboration"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Developer",
+      "company": "Quality Aviation Pvt. Ltd.",
+      "location": "Karachi, Pakistan",
+      "start": "Apr 2026",
+      "end": "Present",
+      "current": true,
+      "points": [
+        "Engineered high-throughput Selenium automation and web scraping systems to extract live aviation data from the secure IATA portal, backed by a Node-based distributed worker architecture and a centralized real-time monitoring and orchestration dashboard.",
+        "Spearheaded the migration of a core enterprise web application from ASP.NET 5 to .NET 9, modernizing 5,000+ lines of complex business logic to improve performance, security, and runtime efficiency.",
+        "Built a centralized repository management system with stream-based file synchronization, chunked uploads/downloads, and client-side compression.",
+        "Designed robust DBMS backup strategies and data integration pipelines, ensuring high availability, fault tolerance, and data integrity across production environments."
+      ]
+    },
+    {
+      "role": "Junior Software Developer",
+      "company": "Quality Aviation Pvt. Ltd.",
+      "location": "Karachi, Pakistan",
+      "start": "Nov 2024",
+      "end": "Mar 2026",
+      "current": false,
+      "points": [
+        "Developed and maintained enterprise-level .NET 8 applications for operational automation and reporting systems.",
+        "Implemented microservice-oriented backend components integrating Google Drive APIs and cloud-based services.",
+        "Delivered monitoring, logging, and reporting solutions that improved operational visibility and reduced manual processing effort.",
+        "Collaborated with operations, production, and management teams to digitize manual workflows and improve efficiency."
+      ]
+    },
+    {
+      "role": "Ethical Hacker Intern",
+      "company": "Secure Dev Labs",
+      "location": "Karachi, Pakistan",
+      "start": "Apr 2026",
+      "end": "May 2026",
+      "current": false,
+      "points": [
+        "Conducted end-to-end security assessments and penetration tests on target web applications, mapping findings against the OWASP Top 10 framework.",
+        "Executed DAST and automated vulnerability scans using Burp Suite and OWASP ZAP; safely verified exploitability of injection and broken-authentication flaws.",
+        "Documented findings, proof-of-concept steps, and risk severity ratings in formal assessment reports with remediation strategies."
+      ]
+    },
+    {
+      "role": "ASP.NET Developer Intern",
+      "company": "Innovadors Solutions",
+      "location": "Karachi, Pakistan",
+      "start": "Aug 2024",
+      "end": "Sep 2024",
+      "current": false,
+      "points": [
+        "Designed RESTful APIs in ASP.NET Core with layered architecture (Controller–Service–Repository), authentication, authorization, and CRUD operations.",
+        "Built full-stack applications including a Car Insurance web app (Angular + ASP.NET Core + MS SQL Server) and an MCQ assessment platform with scoring logic.",
+        "Debugged and optimized Laravel and .NET services to improve system reliability and response times."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "HnH Store",
+      "kind": "Full-Stack E-Commerce Platform",
+      "tag": "Client Project",
+      "stack": ["Angular 18", "Neon PostgreSQL", "VPS"],
+      "points": [
+        "Designed, built, and shipped a production e-commerce jewelry store deployed on a Spaceship VPS with a custom domain for live beta testing.",
+        "Implemented a WhatsApp-based checkout flow, a fuzzy-matching product discovery chatbot, and a responsive Pinterest-style catalog UI."
+      ]
+    },
+    {
+      "name": "Insight Flow",
+      "kind": "RAG Document Intelligence Platform",
+      "tag": "Client Project",
+      "stack": ["Python", "FastAPI", "FastEmbed", "Groq LLM"],
+      "points": [
+        "Built a retrieval-augmented generation PDF question-answering system with an embedded HTML interface for querying document knowledge bases.",
+        "Engineered hash-and-filename incremental sync indexing with automated chunking to JSON storage and vector embeddings.",
+        "Integrated the Groq LLM API to return chat responses with per-chunk citations and summaries."
+      ]
+    },
+    {
+      "name": "DRM Infrastructure",
+      "kind": "AWS Cloud Platform",
+      "tag": "Freelance",
+      "stack": ["AWS EC2", "S3", "PostgreSQL"],
+      "points": [
+        "Architected and deployed a production Digital Rights Management system on AWS EC2 with S3 secure object storage and an encryption pipeline.",
+        "Built a Google Drive ingestion engine normalizing a legacy folder hierarchy into PostgreSQL, with a three-tier role-based interface."
+      ]
+    },
+    {
+      "name": "Repository Management System",
+      "kind": "Stream-based Sync & Backup",
+      "tag": "Quality Aviation",
+      "stack": ["C#", ".NET", "REST"],
+      "points": [
+        "Architected a stream-based file synchronization and backup framework with chunked REST uploads/downloads and client-side high-ratio compression.",
+        "Implemented Push/Pull client-server mechanics to synchronize local work trees with remote repositories."
+      ]
+    },
+    {
+      "name": "Febila Ticketing System",
+      "kind": "UI Engineering",
+      "tag": "Freelance",
+      "stack": ["Vite", "CI/CD", "Vercel"],
+      "link": "https://febillalanding.vercel.app",
+      "points": [
+        "Translated a collaborative Figma mock-up into a pixel-perfect, responsive Vite frontend.",
+        "Established an automated CI/CD deployment pipeline to Vercel on every main branch push."
+      ]
+    },
+    {
+      "name": "Vulnerability Scanner (MCP)",
+      "kind": "Security Tooling",
+      "tag": "Independent",
+      "stack": ["Nmap", "Burp Suite", "MCP"],
+      "points": [
+        "Built an MCP-compliant vulnerability scanner integrating Nmap and Burp Suite for real-time dependency analysis and CVE detection.",
+        "Designed concurrent multi-project scan orchestration with aggregated reporting."
+      ]
+    },
+    {
+      "name": "Q&R Nexus",
+      "kind": "Low-Latency Trading Backend",
+      "tag": "Semester Project",
+      "stack": ["C++ Drogon", "Next.js", "WebSocket", "ML"],
+      "points": [
+        "Engineered a low-latency asynchronous microservices backend in C++ (Drogon) for high-frequency market data ingestion and order processing.",
+        "Built a Next.js trading interface with persistent WebSocket streaming, candlestick rendering, and a 20-day ML forecasting layer."
+      ]
+    },
+    {
+      "name": "Additional Systems",
+      "kind": "Independent & Academic",
+      "tag": "Selected",
+      "stack": [".NET MAUI", "FastAPI", "SDL3"],
+      "points": [
+        "Remote OBS Streaming Deck (.NET MAUI + Windows Service + OBS WebSocket 5.x); Cloud Printing Deck (centralized print REST API).",
+        "Skill Bridge (FastAPI candidate-matching engine); Chess engine in C (SDL3) with full move validation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS, Computer Science & Information Technology",
+      "school": "NED University of Engineering and Technology",
+      "location": "Karachi, Pakistan",
+      "start": "2024",
+      "end": "2028",
+      "status": "In Progress"
+    },
+    {
+      "degree": "Advanced Diploma in Software Engineering (ADSE)",
+      "school": "Aptech Metro Stargate",
+      "location": "Karachi, Pakistan",
+      "start": "2022",
+      "end": "2025",
+      "status": "Completed"
+    }
+  ],
+  "certifications": [
+    { "name": "Advanced C# Language Proficiency", "issuer": "LinkedIn Learning" },
+    { "name": "Technology Architecture & Industry Simulation", "issuer": "Deloitte Australia (Forage)" },
+    { "name": "Google Professional AI Certification", "issuer": "Coursera · 7-course track" }
+  ],
+  "languages": [
+    { "name": "Urdu", "level": "Native" },
+    { "name": "English", "level": "Professional Working" }
+  ],
+  "timeline": [
+    { "year": "2022", "event": "Began Advanced Diploma in Software Engineering — Aptech" },
+    { "year": "2024", "event": "ASP.NET Developer Intern — Innovadors Solutions" },
+    { "year": "2024", "event": "Joined NED University · BS Computer Science" },
+    { "year": "2024", "event": "Junior Software Developer — Quality Aviation" },
+    { "year": "2026", "event": "Ethical Hacker Intern — Secure Dev Labs" },
+    { "year": "2026", "event": "Promoted to Software Developer — Quality Aviation" }
+  ]
+}

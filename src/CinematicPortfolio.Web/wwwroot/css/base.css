@@ -1,0 +1,137 @@
+/* ============================================================================
+   SYED QAIM RAZA — CINEMATIC PORTFOLIO
+   Design system: tactical glass-cockpit / multi-function-display (MFD)
+   Amber phosphor + tactical cyan on void black. Rajdhani + Share Tech Mono.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Rajdhani";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/rajdhani-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Rajdhani";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/rajdhani-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Rajdhani";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/rajdhani-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Share Tech Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/share-tech-mono-latin-400-normal.woff2") format("woff2");
+}
+
+:root {
+  /* Palette — tactical MFD */
+  --void:        #06090d;
+  --void-2:      #090f15;
+  --panel:       rgba(10, 17, 23, 0.72);
+  --panel-solid: #0b1117;
+  --line:        rgba(120, 152, 170, 0.18);
+  --line-strong: rgba(120, 152, 170, 0.42);
+
+  --phosphor:    #e8b23a;   /* signature amber — readouts, boresight */
+  --phosphor-dim:#9a7726;
+  --cyan:        #58c8d6;   /* tactical data */
+  --cyan-dim:    #2f6d76;
+  --ignite:      #ff5a1f;   /* afterburner / alerts, used sparingly */
+  --steel:       #c2cdd6;   /* body text */
+  --steel-dim:   #7c8b96;
+  --dim:         #52626d;
+
+  --glow-amber:  0 0 22px rgba(232, 178, 58, 0.35);
+  --glow-cyan:   0 0 18px rgba(88, 200, 214, 0.30);
+
+  /* Type */
+  --f-display: "Rajdhani", "Bahnschrift", "DIN Alternate", system-ui, sans-serif;
+  --f-mono:    "Share Tech Mono", ui-monospace, "Consolas", monospace;
+
+  --maxw: 1180px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--void);
+  color: var(--steel);
+  font-family: var(--f-display);
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--cyan); text-decoration: none; }
+a:hover { color: var(--phosphor); }
+
+::selection { background: rgba(232, 178, 58, 0.28); color: #fff; }
+
+/* ---- HUD text primitives ------------------------------------------------ */
+.eyebrow {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--phosphor);
+  margin: 0 0 0.75rem;
+}
+.mono { font-family: var(--f-mono); letter-spacing: 0.02em; }
+.dim  { color: var(--dim); }
+
+.display {
+  font-family: var(--f-display);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* ---- Bracketed tactical panel (signature framing) ----------------------- */
+.bracket { position: relative; }
+.bracket::before, .bracket::after {
+  content: "";
+  position: absolute;
+  width: 14px; height: 14px;
+  border: 1px solid var(--line-strong);
+  pointer-events: none;
+}
+.bracket::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; }
+.bracket::after  { bottom: -1px; right: -1px; border-left: 0; border-top: 0; }
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--void); }
+::-webkit-scrollbar-thumb { background: #16222c; border: 2px solid var(--void); }
+::-webkit-scrollbar-thumb:hover { background: var(--cyan-dim); }

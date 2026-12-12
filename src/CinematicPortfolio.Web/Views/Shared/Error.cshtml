@@ -1,0 +1,13 @@
+@model ErrorViewModel
+@{
+    ViewData["Title"] = "Error";
+}
+<section class="panel bracket" style="max-width:40rem;margin:15vh auto;padding:2rem">
+    <p class="eyebrow">SYSTEM STATUS</p>
+    <h1 class="display">FLIGHT PLAN INTERRUPTED</h1>
+    <p>An error occurred while processing your request. Return to <a href="~/index.html">base</a>.</p>
+    @if (Model.ShowRequestId)
+    {
+        <p class="mono dim">Request ID: <code>@Model.RequestId</code></p>
+    }
+</section>
