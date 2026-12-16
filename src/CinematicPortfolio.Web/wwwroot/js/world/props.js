@@ -252,7 +252,7 @@ export class Props {
       ctx.fillStyle = "rgba(14,7,18,0.82)"; ctx.fillRect(0, 0, 512, 320);
       ctx.fillStyle = "#ff2a36"; ctx.fillRect(0, 0, 512, 5);
       ctx.fillStyle = "#ff5470"; ctx.font = "700 24px 'Source Sans 3', sans-serif";
-      ctx.fillText(key.toUpperCase(), 30, 68);
+      ctx.fillText("PORTFOLIO", 30, 68);
       ctx.fillStyle = "#f5eff0"; ctx.font = "700 54px 'Source Serif 4', serif";
       ctx.fillText(label.charAt(0) + label.slice(1).toLowerCase() + ".", 30, 152, 452);
       ctx.fillStyle = "rgba(255,255,255,0.18)"; ctx.fillRect(30, 188, 452, 2);
@@ -278,13 +278,13 @@ export class Props {
     const y = 3.2;
     const bz = HANGAR.backZ + 1.2;
     // Arrange around the hangar interior facing inward
-    this._holoPanel("skills", "SYSTEMS", new THREE.Vector3(-14, y, -14), 0.6);
-    this._holoPanel("projects", "MISSION LOG", new THREE.Vector3(14, y, -14), -0.6);
-    this._holoPanel("experience", "SERVICE RECORD", new THREE.Vector3(-18, y, -2), 1.3);
-    this._holoPanel("education", "TRAINING", new THREE.Vector3(18, y, -2), -1.3);
-    this._holoPanel("certs", "CREDENTIALS", new THREE.Vector3(-14, y, 4), 2.0);
+    this._holoPanel("skills", "SKILLS", new THREE.Vector3(-14, y, -14), 0.6);
+    this._holoPanel("projects", "PROJECTS", new THREE.Vector3(14, y, -14), -0.6);
+    this._holoPanel("experience", "EXPERIENCE", new THREE.Vector3(-18, y, -2), 1.3);
+    this._holoPanel("education", "EDUCATION", new THREE.Vector3(18, y, -2), -1.3);
+    this._holoPanel("certs", "CERTIFICATIONS", new THREE.Vector3(-14, y, 4), 2.0);
     this._holoPanel("contact", "CONTACT", new THREE.Vector3(14, y, 4), -2.0);
-    this._holoPanel("intro", "PILOT PROFILE", new THREE.Vector3(0, y + 0.6, bz), 0);
+    this._holoPanel("intro", "PROFILE", new THREE.Vector3(0, y + 0.6, bz), 0);
   }
 
   update(dt) {

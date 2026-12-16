@@ -101,7 +101,7 @@ function scene1_sky(ctx) {
 
   audio.loop("distantFlight");
   audio.fadeTo("distantFlight", 0.3, 0.2);
-  subtitles.show("FLIGHT OPS // OKBK", "AIRBORNE — CALLSIGN RAZA", 3600 * d);
+  subtitles.show("FLIGHT OPS // OKBK", "AIRBORNE, CALLSIGN RAZA", 3600 * d);
 
   return seq(ctx, (tl) => {
     const step = (dt) => {
@@ -139,7 +139,7 @@ function scene2_radar(ctx) {
   r.setDetection(false);
   audio.stop("distantFlight", 0.8);
   audio.loop("radarLoop");
-  subtitles.show("RADAR — SECTOR SCAN", "TRACKING INBOUND", 2600 * d);
+  subtitles.show("RADAR SCAN", "TRACKING INBOUND", 2600 * d);
 
   return seq(ctx, (tl) => {
     cam(tl, rig, -13.6, 2.9, 1.7, -14.65, 2.5, -1.37, 4.6 * d, 0, "power2.inOut");
@@ -208,7 +208,7 @@ function scene3_approach(ctx) {
     jet.group.position.set(0, groundHeightAtPitch(jet, s.pitch) + s.h, s.z);
     return s;
   };
-  subtitles.show("FINAL APPROACH", "RUNWAY 25 — CLEAR TO LAND", 3400 * d);
+  subtitles.show("FINAL APPROACH", "RUNWAY 25, CLEAR TO LAND", 3400 * d);
 
   return seq(ctx, (tl) => {
     const step = (dt) => {
@@ -536,7 +536,7 @@ function scene7_portfolio(ctx) {
   const a = { t: Math.PI * 0.15 };
   rig.snapTo(center.x + Math.cos(a.t) * radius, height, center.z + Math.sin(a.t) * radius, center.x, 2, center.z);
   hotspots && hotspots.show();
-  subtitles.show("MISSION DOSSIER", "EXPLORE THE RECORD", 3600 * d);
+  subtitles.show("PORTFOLIO", "LOOK AROUND THE HANGAR", 3600 * d);
 
   return seq(ctx, (tl) => {
     tl.to(a, {

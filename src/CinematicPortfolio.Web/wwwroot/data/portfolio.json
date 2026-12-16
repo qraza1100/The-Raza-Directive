@@ -6,8 +6,8 @@
   },
   "identity": {
     "name": "Syed Qaim Raza",
-    "title": "Full-Stack Software Developer",
-    "tagline": ".NET · Angular · Automation & Security",
+    "title": "Software Developer",
+    "tagline": ".NET, automation, security and games",
     "location": "Karachi, Pakistan",
     "nationality": "Pakistani",
     "phone": "+92 333-0600774",
@@ -17,42 +17,158 @@
       "github": "https://github.com/qraza1100"
     }
   },
-  "summary": "Full-stack software developer with 2+ years of experience building enterprise .NET applications, Angular front ends, and high-throughput automation systems. Led the migration of a 5,000+ line enterprise web application from ASP.NET 5 to .NET 9 and engineered Selenium-based data extraction pipelines for the IATA aviation portal. Shipped production e-commerce and client applications end to end, with hands-on application security testing experience (OWASP Top 10, Burp Suite, DAST).",
+  "summary": "Software developer with more than two years of experience. At Quality Aviation I built a code repository system, a CI/CD deploy agent and IATA data automation that run in production, and moved a web application of over 5,000 lines from ASP.NET 5 to .NET 9. My own work includes Insight Flow, a RAG document platform, a security assistant with a fine-tuned Qwen model, a quantum state-vector engine and games made in Unity and C++.",
   "stats": [
-    { "value": "2+", "label": "Years Building" },
-    { "value": "5,000+", "label": "Lines Migrated to .NET 9" },
-    { "value": "12+", "label": "Shipped Projects" },
-    { "value": "10", "label": "OWASP Top 10 Mapped" }
+    {
+      "value": "2+",
+      "label": "Years building"
+    },
+    {
+      "value": "3",
+      "label": "Systems in production"
+    },
+    {
+      "value": "5,000+",
+      "label": "Lines moved to .NET 9"
+    },
+    {
+      "value": "4",
+      "label": "Games and simulations"
+    }
   ],
   "strengths": [
-    { "title": "Build the product", "text": "From Figma or a blank page to a deployed app: responsive front ends, REST APIs and the database behind them.", "stack": ["Angular", "Next.js", "ASP.NET Core", "PostgreSQL"] },
-    { "title": "Engineer the foundation", "text": "Migrations, data pipelines, distributed workers and backup strategies that keep production dependable.", "stack": [".NET 9", "Selenium", "Node.js", "SQL Server"] },
-    { "title": "Harden it", "text": "Security assessments mapped to the OWASP Top 10, with findings written up so they can be fixed.", "stack": ["Burp Suite", "OWASP ZAP", "DAST", "OAuth2 / JWT"] }
+    {
+      "title": "Building the app",
+      "text": "I take a Figma file or an idea and turn it into a deployed application, with responsive screens, REST APIs and the database behind them.",
+      "stack": [
+        "Angular",
+        "Next.js",
+        "ASP.NET Core",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Migrations and data",
+      "text": "I move older applications to current .NET, build data pipelines and distributed workers, and set up backups for production.",
+      "stack": [
+        ".NET 9",
+        "Selenium",
+        "Node.js",
+        "SQL Server"
+      ]
+    },
+    {
+      "title": "Security testing",
+      "text": "I test web applications against the OWASP Top 10 and write up each finding with the steps to fix it.",
+      "stack": [
+        "Burp Suite",
+        "OWASP ZAP",
+        "DAST",
+        "OAuth2 / JWT"
+      ]
+    }
   ],
   "skills": [
     {
       "group": "Languages & Frameworks",
-      "items": ["C# (.NET 9)", "ASP.NET Core MVC", ".NET MAUI", "Python (FastAPI)", "TypeScript", "Angular 17/18", "Next.js", "Node.js", "C++ (Drogon)", "C (SDL3)", "PHP (Laravel)"]
+      "items": [
+        "C# (.NET 9)",
+        "ASP.NET Core MVC",
+        ".NET MAUI",
+        "Python (FastAPI)",
+        "TypeScript",
+        "Angular 17/18",
+        "Next.js",
+        "Node.js",
+        "C++ (Drogon)",
+        "C (SDL3)",
+        "PHP (Laravel)"
+      ]
     },
     {
       "group": "Databases & Storage",
-      "items": ["PostgreSQL", "Neon Serverless", "MS SQL Server", "MySQL", "SQLAlchemy ORM", "AWS S3", "Backup & Integration"]
+      "items": [
+        "PostgreSQL",
+        "Neon Serverless",
+        "MS SQL Server",
+        "MySQL",
+        "SQLAlchemy ORM",
+        "AWS S3",
+        "Backup & Integration"
+      ]
     },
     {
       "group": "Cloud & DevOps",
-      "items": ["AWS EC2", "Microsoft Azure", "DigitalOcean", "Cloudflare Pages", "Vercel", "Heroku", "CI/CD", "REST API Design", "WebSockets", "Distributed Workers"]
+      "items": [
+        "AWS EC2",
+        "Microsoft Azure",
+        "DigitalOcean",
+        "Cloudflare Pages",
+        "Vercel",
+        "Heroku",
+        "CI/CD",
+        "REST API Design",
+        "WebSockets",
+        "Distributed Workers"
+      ]
     },
     {
       "group": "Security & AppSec",
-      "items": ["Web App Pen Testing", "DAST", "OWASP Top 10", "Burp Suite", "OWASP ZAP", "OAuth2 / JWT", "Input Sanitization", "Encryption"]
+      "items": [
+        "Web app penetration testing",
+        "DAST",
+        "OWASP Top 10",
+        "Burp Suite",
+        "OWASP ZAP",
+        "OAuth2 / JWT",
+        "Input Sanitization",
+        "Encryption"
+      ]
     },
     {
       "group": "Automation & Data",
-      "items": ["Selenium Web Scraping", "Data Pipelines", "Shell Scripting", "Task Automation", "Command & Control Dashboards"]
+      "items": [
+        "Selenium Web Scraping",
+        "Data Pipelines",
+        "Shell Scripting",
+        "Task Automation",
+        "Monitoring and control dashboards"
+      ]
     },
     {
       "group": "Tools & Practice",
-      "items": ["Git / GitHub", "Figma", "Adobe XD", "Agile / Scrum", "Cross-functional Collaboration"]
+      "items": [
+        "Git / GitHub",
+        "Figma",
+        "Adobe XD",
+        "Agile / Scrum",
+        "Cross-team work"
+      ]
+    },
+    {
+      "group": "Game Development",
+      "items": [
+        "Unity 6.3 (URP)",
+        "C#",
+        "C++",
+        "OpenGL / GLUT",
+        "Blender",
+        "Three.js",
+        "WebGL",
+        "GSAP",
+        "Game design"
+      ]
+    },
+    {
+      "group": "Research & AI",
+      "items": [
+        "Quantum state-vector simulation",
+        "Bell / CHSH tests",
+        "NumPy",
+        "LLM fine-tuning (QLoRA)",
+        "RAG pipelines",
+        "Dataset curation"
+      ]
     }
   ],
   "experience": [
@@ -64,10 +180,11 @@
       "end": "Present",
       "current": true,
       "points": [
-        "Engineered high-throughput Selenium automation and web scraping systems to extract live aviation data from the secure IATA portal, backed by a Node-based distributed worker architecture and a centralized real-time monitoring and orchestration dashboard.",
-        "Spearheaded the migration of a core enterprise web application from ASP.NET 5 to .NET 9, modernizing 5,000+ lines of complex business logic to improve performance, security, and runtime efficiency.",
-        "Built a centralized repository management system with stream-based file synchronization, chunked uploads/downloads, and client-side compression.",
-        "Designed robust DBMS backup strategies and data integration pipelines, ensuring high availability, fault tolerance, and data integrity across production environments."
+        "Built Selenium scrapers that collect live aviation data from the IATA portal, running on distributed Node workers with a dashboard that monitors and directs them in real time.",
+        "Moved a core web application with over 5,000 lines of business logic from ASP.NET 5 to .NET 9, improving performance and security.",
+        "Built a deployment agent that runs the CI/CD pipeline for internal applications.",
+        "Built a central repository system that syncs files as streams, sends them in chunks and compresses them on the client.",
+        "Set up database backup plans and data integration pipelines for production."
       ]
     },
     {
@@ -78,10 +195,10 @@
       "end": "Mar 2026",
       "current": false,
       "points": [
-        "Developed and maintained enterprise-level .NET 8 applications for operational automation and reporting systems.",
-        "Implemented microservice-oriented backend components integrating Google Drive APIs and cloud-based services.",
-        "Delivered monitoring, logging, and reporting solutions that improved operational visibility and reduced manual processing effort.",
-        "Collaborated with operations, production, and management teams to digitize manual workflows and improve efficiency."
+        "Built and maintained .NET 8 applications for operations automation and reporting.",
+        "Wrote backend services that connect to Google Drive and other cloud services.",
+        "Added monitoring, logging and reports, which cut manual work and made operations easier to follow.",
+        "Worked with operations, production and management teams to turn manual processes into software."
       ]
     },
     {
@@ -92,9 +209,9 @@
       "end": "May 2026",
       "current": false,
       "points": [
-        "Conducted end-to-end security assessments and penetration tests on target web applications, mapping findings against the OWASP Top 10 framework.",
-        "Executed DAST and automated vulnerability scans using Burp Suite and OWASP ZAP; safely verified exploitability of injection and broken-authentication flaws.",
-        "Documented findings, proof-of-concept steps, and risk severity ratings in formal assessment reports with remediation strategies."
+        "Ran security assessments and penetration tests on web applications and mapped the findings to the OWASP Top 10.",
+        "Scanned with Burp Suite and OWASP ZAP, and safely confirmed whether injection and login flaws could be exploited.",
+        "Wrote reports with proof-of-concept steps, severity ratings and fixes."
       ]
     },
     {
@@ -105,101 +222,174 @@
       "end": "Sep 2024",
       "current": false,
       "points": [
-        "Designed RESTful APIs in ASP.NET Core with layered architecture (Controller–Service–Repository), authentication, authorization, and CRUD operations.",
-        "Built full-stack applications including a Car Insurance web app (Angular + ASP.NET Core + MS SQL Server) and an MCQ assessment platform with scoring logic.",
-        "Debugged and optimized Laravel and .NET services to improve system reliability and response times."
+        "Designed REST APIs in ASP.NET Core with controller, service and repository layers, sign-in, permissions and CRUD.",
+        "Built a car insurance web app (Angular, ASP.NET Core, SQL Server) and a multiple-choice testing platform with scoring.",
+        "Debugged and tuned Laravel and .NET services to make them faster and more reliable."
       ]
     }
   ],
   "projects": [
     {
-      "name": "HnH Store",
-      "highlight": { "value": "End to end", "label": "Catalogue to WhatsApp checkout" },
-      "kind": "Full-Stack E-Commerce Platform",
-      "tag": "Client Project",
-      "stack": ["Angular 18", "Neon PostgreSQL", "VPS"],
+      "name": "Repository Management System",
+      "kind": "Code repository and backup",
+      "tag": "Quality Aviation",
+      "highlight": {
+        "value": "Changed files only",
+        "label": "Compared by SHA-256"
+      },
+      "stack": [
+        "C#",
+        ".NET 9",
+        "ASP.NET Core",
+        "Windows"
+      ],
       "points": [
-        "Designed, built, and shipped a production e-commerce jewelry store deployed on a Spaceship VPS with a custom domain for live beta testing.",
-        "Implemented a WhatsApp-based checkout flow, a fuzzy-matching product discovery chatbot, and a responsive Pinterest-style catalog UI."
+        "Quality Aviation's own code repository and backup system, running in production. An ASP.NET Core API keeps a versioned snapshot of every project.",
+        "A push sends only the files that differ from the latest version, compared by SHA-256 hash.",
+        "One client program works as a terminal menu, also usable over SSH, or as a Windows application.",
+        "It covers push, pull, clone, version history and switching back to an earlier version."
+      ]
+    },
+    {
+      "name": "IATA Data Automation",
+      "kind": "Live data collection",
+      "tag": "Quality Aviation",
+      "highlight": {
+        "value": "Live IATA data",
+        "label": "Collected by distributed workers"
+      },
+      "stack": [
+        "Selenium",
+        "Node.js",
+        ".NET",
+        "Monitoring dashboard"
+      ],
+      "points": [
+        "Selenium automation that collects live aviation data from the IATA portal for Quality Aviation, running in production.",
+        "Distributed Node workers share the jobs.",
+        "A central dashboard monitors and directs the workers in real time."
+      ]
+    },
+    {
+      "name": "CI/CD Deploy Agent",
+      "kind": "Build and deployment pipeline",
+      "tag": "Quality Aviation",
+      "highlight": {
+        "value": "Safe rollback",
+        "label": "Back to an earlier release in seconds"
+      },
+      "stack": [
+        "C#",
+        ".NET 9",
+        "Windows service",
+        "Health checks"
+      ],
+      "points": [
+        "A deployment agent that builds, tests and runs applications straight from the repository system, running in production at Quality Aviation.",
+        "If any stage of the pipeline fails, the live application is left untouched.",
+        "Rolling back uses a release that was built before, so it takes seconds. The last five releases are kept.",
+        "It restarts applications that crash or stop answering health checks, opens incidents and records an audit trail."
       ]
     },
     {
       "name": "Insight Flow",
-      "highlight": { "value": "Cited answers", "label": "Retrieval over your PDFs" },
-      "kind": "RAG Document Intelligence Platform",
-      "tag": "Client Project",
-      "stack": ["Python", "FastAPI", "FastEmbed", "Groq LLM"],
+      "kind": "RAG document intelligence platform",
+      "tag": "Independent",
+      "highlight": {
+        "value": "Cited answers",
+        "label": "Over your own documents"
+      },
+      "stack": [
+        "Python",
+        "FastAPI",
+        "FastEmbed",
+        "Groq",
+        "DistilBERT"
+      ],
       "points": [
-        "Built a retrieval-augmented generation PDF question-answering system with an embedded HTML interface for querying document knowledge bases.",
-        "Engineered hash-and-filename incremental sync indexing with automated chunking to JSON storage and vector embeddings.",
-        "Integrated the Groq LLM API to return chat responses with per-chunk citations and summaries."
+        "A retrieval-augmented platform that answers questions about your documents and cites the passages it used.",
+        "It re-indexes only what changed, tracked by file hash, splits text into chunks and creates embeddings for search.",
+        "It also analyses customer feedback: it imports spreadsheets, classifies each review with a DistilBERT and VADER blend and sorts it into categories.",
+        "Each complaint category gets a risk score, and written reports are generated with Groq and streamed as they are written."
       ]
     },
     {
-      "name": "DRM Infrastructure",
-      "highlight": { "value": "3 roles", "label": "Tiered access on AWS" },
-      "kind": "AWS Cloud Platform",
-      "tag": "Freelance",
-      "stack": ["AWS EC2", "S3", "PostgreSQL"],
+      "name": "HnH Store",
+      "kind": "Full-stack e-commerce platform",
+      "tag": "Client project",
+      "highlight": {
+        "value": "WhatsApp checkout",
+        "label": "For an online jewelry store"
+      },
+      "stack": [
+        "Angular 18",
+        "Neon PostgreSQL",
+        "VPS"
+      ],
       "points": [
-        "Architected and deployed a production Digital Rights Management system on AWS EC2 with S3 secure object storage and an encryption pipeline.",
-        "Built a Google Drive ingestion engine normalizing a legacy folder hierarchy into PostgreSQL, with a three-tier role-based interface."
-      ]
-    },
-    {
-      "name": "Repository Management System",
-      "highlight": { "value": "Chunked sync", "label": "Stream-based push and pull" },
-      "kind": "Stream-based Sync & Backup",
-      "tag": "Quality Aviation",
-      "stack": ["C#", ".NET", "REST"],
-      "points": [
-        "Architected a stream-based file synchronization and backup framework with chunked REST uploads/downloads and client-side high-ratio compression.",
-        "Implemented Push/Pull client-server mechanics to synchronize local work trees with remote repositories."
+        "Designed, built and shipped an online jewelry store for a client.",
+        "Checkout runs over WhatsApp, with a chatbot that finds products even when they are misspelled.",
+        "The catalog uses a responsive, Pinterest-style layout."
       ]
     },
     {
       "name": "Febila Ticketing System",
-      "highlight": { "value": "Figma to live", "label": "Deployed on every push" },
-      "kind": "UI Engineering",
+      "kind": "Figma to front end",
       "tag": "Freelance",
-      "stack": ["Vite", "CI/CD", "Vercel"],
-      "link": "https://febillalanding.vercel.app",
+      "highlight": {
+        "value": "Figma to web",
+        "label": "Built to the design"
+      },
+      "stack": [
+        "Vite",
+        "CI/CD",
+        "Vercel"
+      ],
       "points": [
-        "Translated a collaborative Figma mock-up into a pixel-perfect, responsive Vite frontend.",
-        "Established an automated CI/CD deployment pipeline to Vercel on every main branch push."
+        "A freelance task to implement a Figma design as a responsive Vite front end.",
+        "Every push to the main branch deploys to Vercel."
+      ],
+      "link": "https://febillalanding.vercel.app"
+    },
+    {
+      "name": "DRM Infrastructure",
+      "kind": "AWS platform",
+      "tag": "Freelance",
+      "highlight": {
+        "value": "3 user roles",
+        "label": "Encrypted files on AWS"
+      },
+      "stack": [
+        "AWS EC2",
+        "S3",
+        "PostgreSQL"
+      ],
+      "points": [
+        "A digital rights management system built on AWS, with files encrypted and stored in S3.",
+        "A Google Drive import turns an old folder structure into PostgreSQL records, with access for three user roles."
       ]
     },
     {
       "name": "Vulnerability Scanner (MCP)",
-      "highlight": { "value": "Live CVEs", "label": "Nmap and Burp Suite, one server" },
-      "kind": "Security Tooling",
+      "kind": "Security assistant and fine-tuned model",
       "tag": "Independent",
-      "stack": ["Nmap", "Burp Suite", "MCP"],
+      "highlight": {
+        "value": "Fine-tuned Qwen",
+        "label": "Qwen2.5-Coder-7B-Instruct"
+      },
+      "stack": [
+        "Python",
+        "Qwen2.5-Coder",
+        "QLoRA",
+        "MCP",
+        "Nmap",
+        "Burp Suite"
+      ],
       "points": [
-        "Built an MCP-compliant vulnerability scanner integrating Nmap and Burp Suite for real-time dependency analysis and CVE detection.",
-        "Designed concurrent multi-project scan orchestration with aggregated reporting."
-      ]
-    },
-    {
-      "name": "Q&R Nexus",
-      "highlight": { "value": "20-day view", "label": "ML forecast over live streams" },
-      "kind": "Low-Latency Trading Backend",
-      "tag": "Semester Project",
-      "stack": ["C++ Drogon", "Next.js", "WebSocket", "ML"],
-      "points": [
-        "Engineered a low-latency asynchronous microservices backend in C++ (Drogon) for high-frequency market data ingestion and order processing.",
-        "Built a Next.js trading interface with persistent WebSocket streaming, candlestick rendering, and a 20-day ML forecasting layer."
-      ]
-    },
-    {
-      "name": "Additional Systems",
-      "highlight": { "value": "C to MAUI", "label": "Desktop, mobile and engines" },
-      "kind": "Independent & Academic",
-      "tag": "Selected",
-      "stack": [".NET MAUI", "FastAPI", "SDL3"],
-      "points": [
-        "Remote OBS Streaming Deck (.NET MAUI + Windows Service + OBS WebSocket 5.x); Cloud Printing Deck (centralized print REST API).",
-        "Skill Bridge (FastAPI candidate-matching engine); Chess engine in C (SDL3) with full move validation."
+        "A security assistant that drives Nmap, Burp Suite and other tools over MCP, checks dependencies for known CVEs and scans several projects at once.",
+        "I assembled an instruction dataset of about 890,000 examples from vulnerability, exploit and security standard sources, removed duplicates and split it for training.",
+        "Qwen2.5-Coder-7B-Instruct was fine-tuned on that data with QLoRA, supported by a retrieval corpus.",
+        "An agent loop analyses a target, tests it inside an agreed scope and writes the report. It is meant for authorised testing and lab use."
       ]
     }
   ],
@@ -222,20 +412,225 @@
     }
   ],
   "certifications": [
-    { "name": "Advanced C# Language Proficiency", "issuer": "LinkedIn Learning" },
-    { "name": "Technology Architecture & Industry Simulation", "issuer": "Deloitte Australia (Forage)" },
-    { "name": "Google Professional AI Certification", "issuer": "Coursera · 7-course track" }
+    {
+      "name": "McKinsey.org Forward Program",
+      "issuer": "McKinsey.org · Dec 2026"
+    },
+    {
+      "name": "Advanced C#: Language Features",
+      "issuer": "LinkedIn Learning · Aug 2025"
+    },
+    {
+      "name": "Deloitte Australia Technology Job Simulation",
+      "issuer": "Forage · Aug 2025"
+    },
+    {
+      "name": "Google Professional AI Certification",
+      "issuer": "Coursera · 7-course track"
+    }
   ],
   "languages": [
-    { "name": "Urdu", "level": "Native" },
-    { "name": "English", "level": "Professional Working" }
+    {
+      "name": "Urdu",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Professional Working"
+    }
   ],
   "timeline": [
-    { "year": "2022", "event": "Began Advanced Diploma in Software Engineering — Aptech" },
-    { "year": "2024", "event": "ASP.NET Developer Intern — Innovadors Solutions" },
-    { "year": "2024", "event": "Joined NED University · BS Computer Science" },
-    { "year": "2024", "event": "Junior Software Developer — Quality Aviation" },
-    { "year": "2026", "event": "Ethical Hacker Intern — Secure Dev Labs" },
-    { "year": "2026", "event": "Promoted to Software Developer — Quality Aviation" }
+    {
+      "year": "2022",
+      "event": "Started the Advanced Diploma in Software Engineering at Aptech"
+    },
+    {
+      "year": "2024",
+      "event": "ASP.NET developer intern at Innovadors Solutions"
+    },
+    {
+      "year": "2024",
+      "event": "Started BS Computer Science at NED University"
+    },
+    {
+      "year": "2024",
+      "event": "Joined Quality Aviation as a junior software developer"
+    },
+    {
+      "year": "2026",
+      "event": "Ethical hacker intern at Secure Dev Labs"
+    },
+    {
+      "year": "2026",
+      "event": "Promoted to software developer at Quality Aviation"
+    }
+  ],
+  "games": [
+    {
+      "name": "Qollapse: The Last Observer",
+      "kind": "Puzzle game on a quantum engine",
+      "tag": "Team lead",
+      "highlight": {
+        "value": "Real quantum rules",
+        "label": "Powered by a C++ simulator"
+      },
+      "stack": [
+        "Unity 6.3",
+        "C#",
+        "C++",
+        "OpenGL"
+      ],
+      "points": [
+        "A Unity puzzle game built on a quantum simulator written in C++, so the riddles follow real quantum behaviour.",
+        "I led a team of four, set the scope and schedule, and built the C++ engine and the live dashboard.",
+        "The dashboard, written in C++ and OpenGL, shows the quantum state while the game runs."
+      ],
+      "trailer": {
+        "video": "media/qollapse-trailer.mp4",
+        "poster": "media/qollapse-trailer.jpg"
+      },
+      "docs": [
+        {
+          "label": "Game design document",
+          "href": "media/qollapse-game-design.pdf"
+        },
+        {
+          "label": "Technical design document",
+          "href": "media/qollapse-technical-design.pdf"
+        },
+        {
+          "label": "Drawing set",
+          "href": "media/qollapse-drawing-set.pdf"
+        },
+        {
+          "label": "Script and cinematography",
+          "href": "media/qollapse-script.pdf"
+        }
+      ]
+    },
+    {
+      "name": "The Drowned Sanctum",
+      "kind": "3D maze escape",
+      "tag": "University project",
+      "highlight": {
+        "value": "90-second escape",
+        "label": "Once you take the Heart"
+      },
+      "stack": [
+        "Unity 6.3",
+        "URP",
+        "C#",
+        "Blender"
+      ],
+      "points": [
+        "A top-down 3D maze escape under the sea: find three sigils, take the Heart of Eternity and get out before the temple seals.",
+        "Built in Unity with props modelled in Blender, using AI-assisted development."
+      ],
+      "trailer": {
+        "video": "media/drowned-sanctum-trailer.mp4",
+        "poster": "media/drowned-sanctum-trailer.jpg"
+      },
+      "docs": [
+        {
+          "label": "Presentation",
+          "href": "media/drowned-sanctum-presentation.pdf"
+        },
+        {
+          "label": "Mood board",
+          "href": "media/drowned-sanctum-moodboard.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Spider Swarm",
+      "kind": "Wave shooter",
+      "tag": "University lab",
+      "highlight": {
+        "value": "4 spider types",
+        "label": "Including a Brood Mother boss"
+      },
+      "stack": [
+        "C++",
+        "OpenGL",
+        "GLUT"
+      ],
+      "points": [
+        "An arcade shooter where every missed shot can split a spider in two.",
+        "Combos, bug bombs, spitters that aim ahead of you, lunging hunters and a Brood Mother that keeps laying spiderlings.",
+        "Easy and hard modes with a saved high score."
+      ]
+    },
+    {
+      "name": "Cinematic Flight Portfolio",
+      "kind": "3D film inside this website",
+      "tag": "Personal",
+      "highlight": {
+        "value": "Fly, land, explore",
+        "label": "A film you can walk around in"
+      },
+      "stack": [
+        "Three.js",
+        "GSAP",
+        "Blender",
+        "WebGL"
+      ],
+      "points": [
+        "The 3D part of this portfolio: a fighter jet over a mountain valley, a landing at an airbase and a hangar you can look around.",
+        "The airbase and jet rig were built in Blender, and the scene runs in the browser with Three.js."
+      ],
+      "link": "cinematic.html",
+      "trailer": {
+        "video": "media/flight-film-trailer.mp4",
+        "poster": "media/flight-film-trailer.jpg"
+      }
+    }
+  ],
+  "research": [
+    {
+      "name": "Qollapse engine",
+      "kind": "Quantum state-vector simulator",
+      "tag": "Qollapse backend",
+      "highlight": {
+        "value": "CHSH about 2.83",
+        "label": "Above the classical limit of 2"
+      },
+      "stack": [
+        "C++17",
+        "Python",
+        "NumPy",
+        "CMake"
+      ],
+      "points": [
+        "A C++17 quantum state-vector simulator with a flat C interface, made to run in real time inside a game loop.",
+        "Its tests check that it breaks the classical CHSH limit of 2, reaching about 2.83, and a NumPy reference model verifies the results.",
+        "It is the back end of Qollapse: The Last Observer."
+      ],
+      "docs": [
+        {
+          "label": "Technical design document",
+          "href": "media/qollapse-technical-design.pdf"
+        }
+      ]
+    }
+  ],
+  "more": [
+    {
+      "name": "Other projects",
+      "highlight": {
+        "value": "4 more builds",
+        "label": "Desktop, print, matching and chess"
+      },
+      "kind": "Personal and university work",
+      "tag": "Selected",
+      "stack": [
+        ".NET MAUI",
+        "FastAPI",
+        "SDL3"
+      ],
+      "points": [
+        "A remote control deck for OBS (.NET MAUI, a Windows service and OBS WebSocket 5) and a central print server with a REST API.",
+        "Skill Bridge, which matches candidates to roles (FastAPI), and a chess engine in C with SDL3 that checks every move."
+      ]
+    }
   ]
 }

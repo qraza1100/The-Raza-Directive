@@ -4,7 +4,7 @@
 export function initRail(section) {
   const pin = section.querySelector(".rail-pin");
   const track = section.querySelector(".rail-track");
-  const desktop = matchMedia("(min-width: 900px) and (min-height: 680px) and (prefers-reduced-motion: no-preference)");
+  const desktop = matchMedia("(min-width: 900px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)");
   let overflow = 0, raf = 0, visible = false, last = null;
 
   function measure() {
@@ -52,13 +52,15 @@ export function initRail(section) {
     track.addEventListener("lostpointercapture", up, { once: true });
   });
 
-  // keyboard: a focused link off to the side scrolls into view
+  // keyboard only: a focused card off to the side scrolls into view. A mouse press also focuses a button,
+  // and moving the page at that moment would swallow the click.
   track.addEventListener("focusin", (e) => {
-    if (!desktop.matches) return;
+    if (!desktop.matches || !e.target.matches(":focus-visible")) return;
     const card = e.target.closest(".rail-card");
     const x = Math.min(card.offsetLeft - track.offsetLeft, overflow);
     window.scrollTo({ top: section.offsetTop + x, behavior: "instant" });
     pin.scrollLeft = 0;
+    track.parentElement.scrollLeft = 0;
   });
 
   new ResizeObserver(measure).observe(track);

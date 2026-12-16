@@ -109,6 +109,10 @@ export function initStage(stage, onShot) {
 
   const layers = [...stage.querySelectorAll("[data-depth]")];
   const now = { ...shotFor("hero") };
+  // a menu jump lands on the new pose while the page is faded out, with nothing to replay
+  let snap = false;
+  window.addEventListener("page-jump", () => { snap = true; });
+
   let cx = 0, cy = 0, act = 0, film = TAKE.start, last = performance.now(), blinkAt = 2;
 
   // where the take should be for this scroll position, in seconds
@@ -125,7 +129,7 @@ export function initStage(stage, onShot) {
     const dt = Math.min((time - last) / 1000, 0.1);
     last = time;
     const calm = still.matches;
-    const k = calm ? 1 : 1 - Math.exp(-dt * 8);
+    const k = calm || snap ? 1 : 1 - Math.exp(-dt * 5);
     const seconds = time / 1000;
     const line = timeline();
     const a = shotFor(line.from), b = shotFor(line.to);
@@ -159,8 +163,12 @@ export function initStage(stage, onShot) {
     const idle = calm ? 0 : 1;
     const done = !performing;
     if (mode === "film") {
-      film += (takeAt(window.scrollY) - film) * (calm ? 1 : 1 - Math.exp(-dt * 6));   // eased, so wheel steps don't jump
-      draw?.(film / TAKE.length);
+      // eased and never faster than 2.2x real time; a gap too big to play (scrollbar drag) dissolves
+      const goal = takeAt(window.scrollY), gap = goal - film;
+      const dissolve = !calm && !snap && Math.abs(gap) > 3;
+      if (calm || snap || dissolve) film = goal;
+      else film += Math.min(Math.max(gap * (1 - Math.exp(-dt * 6)), -2.2 * dt), 2.2 * dt);
+      draw?.(film / TAKE.length, dissolve);
     } else if (mode === "photo") {
       const torso = now.torso + sway * 3 + idle * Math.sin(seconds * 0.8) * 0.5;
       draw?.({
@@ -185,6 +193,7 @@ export function initStage(stage, onShot) {
       clear: performing ? routine.clear : { on: 1, show: 0, side: "R", drop: 0 },
       dark: performing ? routine.dark : { on: 1, show: done ? 1 : 0, side: "R", drop: now.drop },
     });
+    snap = false;
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);

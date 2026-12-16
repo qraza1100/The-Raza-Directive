@@ -1,6 +1,7 @@
 /* Landing page: fill the screens from data/portfolio.json, then wire up the stage and widgets. */
 import { initStage } from "./stage.js";
 import { initRail } from "./rail.js";
+import { initSmoothScroll } from "./smooth.js";
 import { initCoverflow, initTimeline, initTabs, initContact } from "./widgets.js";
 
 const $ = (s) => document.querySelector(s);
@@ -11,7 +12,7 @@ const host = (url) => url.replace(/^https?:\/\/(www\.)?/, "");
 
 function renderStrengths(box, list) {
   box.innerHTML =
-    `<p class="cmd">inspect --strengths</p>` +
+    `<p class="cmd">What I can help with</p>` +
     list.map((s, i) => `<button type="button" aria-pressed="false"><b>${pad(i + 1)}</b>${esc(s.title)}</button>`).join("") +
     `<div class="detail" aria-live="polite"></div>`;
   const buttons = [...box.querySelectorAll("button")];
@@ -24,18 +25,55 @@ function renderStrengths(box, list) {
   show(0);
 }
 
-function renderWork(track, projects) {
+function initWork(data) {
+  const track = $("#work-track");
+  const section = $("#work");
+  const dialog = $("#project-detail");
+  const tabs = [...section.querySelectorAll(".rail-tabs button")];
+  let list = "projects";
+
+  function show(name) {
+    list = name;
+    renderCards(track, data[name]);
+    tabs.forEach((t) => t.setAttribute("aria-pressed", t.dataset.list === name));
+    track.scrollLeft = 0;
+    if (section.classList.contains("is-pinned") && section.getBoundingClientRect().top < 0) {
+      window.scrollTo({ top: section.offsetTop, behavior: "instant" });
+    }
+  }
+  tabs.forEach((t) => t.addEventListener("click", () => show(t.dataset.list)));
+
+  track.addEventListener("click", (e) => {
+    const button = e.target.closest("button[data-i]");
+    if (!button) return;
+    const p = data[list][+button.dataset.i];
+    dialog.querySelector(".detail-kind").textContent = `${p.kind} / ${p.tag}`;
+    dialog.querySelector("h3").textContent = p.name;
+    dialog.querySelector(".detail-body").innerHTML =
+      (p.trailer ? `<video controls playsinline preload="none" poster="${esc(p.trailer.poster)}" src="${esc(p.trailer.video)}"></video>` : "") +
+      p.points.map((x) => `<p>${esc(x)}</p>`).join("") + chips(p.stack) +
+      (p.docs ? `<ul class="docs">${p.docs.map((x) => `<li><a href="${esc(x.href)}" target="_blank" rel="noopener">${esc(x.label)} <span>PDF ↗</span></a></li>`).join("")}</ul>` : "") +
+      (p.link ? `<p><a href="${esc(p.link)}" target="_blank" rel="noopener">Open it ↗</a></p>` : "");
+    dialog.showModal();
+  });
+  dialog.querySelector(".detail-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener("close", () => dialog.querySelector("video")?.pause());
+  show(list);
+}
+
+function renderCards(track, projects) {
   track.innerHTML = projects.map((p, i) =>
     `<article class="rail-card glass">
-      <p class="top"><span>${pad(i + 1)} / Selected build</span><span>${esc(p.tag)}</span></p>
+      <p class="top"><span>${pad(i + 1)}</span><span>${esc(p.tag)}</span></p>
       <p class="metric">${esc(p.highlight.value)}</p>
       <p class="metric-note">${esc(p.highlight.label)}</p>
       <p class="kind">${esc(p.kind)}</p>
       <h3>${esc(p.name)}</h3>
       <p class="desc">${esc(p.points[0])}</p>
       ${chips(p.stack)}
-      <p class="foot"><span>Raza / ${pad(i + 1)}</span>${p.link
-        ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">Explore project ↗</a>`
+      <p class="foot"><button type="button" data-i="${i}">${p.trailer ? "▶ Trailer and details" : p.docs ? "Details and documents" : "Full details"}</button>${p.link
+        ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">Open ↗</a>`
         : ""}</p>
     </article>`).join("");
 }
@@ -50,7 +88,7 @@ function renderTimeline(list, data) {
     ...data.experience.map((j) => ({
       type: "work", start: j.start, end: j.end, title: j.role, org: j.company, where: j.location,
       body: `<p class="desc">${esc(j.points[0])}</p>` + (j.points.length > 1
-        ? `<details><summary>${j.points.length - 1} more</summary><ul>${j.points.slice(1).map((p) => `<li>${esc(p)}</li>`).join("")}</ul></details>`
+        ? `<details><summary>${j.points.length - 1} more points</summary><ul>${j.points.slice(1).map((p) => `<li>${esc(p)}</li>`).join("")}</ul></details>`
         : ""),
     })),
     ...data.education.map((e) => ({
@@ -80,16 +118,15 @@ function renderToolkit(kit, groups) {
 
 function renderCredentials(track, data) {
   const records = [
-    ...data.certifications.map((c) => ({ issuer: c.issuer, title: c.name })),
-    ...data.education.map((e) => ({ issuer: e.school, title: e.degree })),
+    ...data.certifications.map((c) => ({ type: "Certificate", issuer: c.issuer, title: c.name })),
+    ...data.education.map((e) => ({ type: "Education", issuer: e.school, title: e.degree })),
   ];
   track.innerHTML = records.map((r, i) =>
     `<li class="cf-card glass" data-title="${esc(r.title)}">
-      <p class="rec">Learning record / ${pad(i + 1)}</p>
+      <p class="rec">${r.type} / ${pad(i + 1)}</p>
       <p class="mono" aria-hidden="true">${esc(r.issuer[0])}</p>
       <p class="issuer">${esc(r.issuer)}</p>
       <h3>${esc(r.title)}</h3>
-      <p class="foot"><span>CV / ${pad(i + 1)}</span><span>✓ Résumé-listed</span></p>
     </li>`).join("");
 }
 
@@ -102,6 +139,26 @@ function renderContact(id) {
     `<li><a href="${esc(id.links.github)}" target="_blank" rel="noopener" title="${esc(host(id.links.github))}">GitHub ↗</a></li>` +
     `<li><a href="tel:${id.phone.replace(/[^+\d]/g, "")}">${esc(id.phone)}</a></li>` +
     `<li>${esc(id.location)}</li>`;
+}
+
+/* Menu and in-page links fade across to the section instead of scrolling past everything in between. */
+function initJumps() {
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  let busy = 0;
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    const target = link && link.hash && document.getElementById(link.hash.slice(1));
+    if (!target || link.classList.contains("skip-link") || e.ctrlKey || e.metaKey) return;
+    e.preventDefault();
+    document.body.classList.add("jumping");
+    clearTimeout(busy);
+    busy = setTimeout(() => {
+      window.scrollTo({ top: target.offsetTop, behavior: "instant" });
+      history.pushState(null, "", link.hash);
+      window.dispatchEvent(new Event("page-jump"));
+      requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove("jumping")));
+    }, calm.matches ? 0 : 220);
+  });
 }
 
 function initNav() {
@@ -119,6 +176,8 @@ async function boot() {
   document.documentElement.classList.add("js");
   $("#yr").textContent = new Date().getFullYear();
   initStage($(".stage"), initNav());
+  initSmoothScroll();
+  initJumps();
 
   let data;
   try {
@@ -128,7 +187,7 @@ async function boot() {
     return;
   }
   renderStrengths($("[data-strengths]"), data.strengths);
-  renderWork($("#work-track"), data.projects);
+  initWork(data);
   renderTimeline($("#tl-list"), data);
   renderToolkit($(".kit"), data.skills);
   renderCredentials($("#cf-track"), data);

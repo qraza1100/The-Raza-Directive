@@ -8,7 +8,7 @@ My portfolio now opens like a movie poster and ends inside an aircraft hangar.
 
 I'm Syed Qaim Raza, a full-stack developer in Karachi. I work mainly in .NET 9 and Angular, with hands-on experience in application security testing. I wanted a site that shows how I build, alongside the list of what I have built.
 
-It has two parts.
+It covers my production work at Quality Aviation, my own projects, the games I have made (with trailers and design documents) and a quantum simulator, in two parts.
 
 The first is a 2D story that you drive by scrolling. As you move down, the figure takes off his glasses and puts on sunglasses while the page walks through my projects, career, skills and certifications.
 
@@ -31,8 +31,8 @@ I'm open to collaboration on full-stack, .NET and security-minded engineering wo
 
 ## Alt text for the images
 
-- Poster: Screens of Syed Qaim Raza's portfolio website in black and red, with a man in a black suit, above stills of a 3D fighter jet and hangar.
-- Banner: The portfolio's opening screen beside a still from its 3D flight film.
+- Poster: Screens of Syed Qaim Raza's portfolio website in black and red, with a man in a black suit, with phone layouts of the same site and a small still from its 3D flight film.
+- Banner: The portfolio's opening screen with two phone layouts and a small still from its 3D flight film.
 
 ## Reach notes
 

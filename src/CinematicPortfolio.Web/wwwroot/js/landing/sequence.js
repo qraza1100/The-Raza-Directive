@@ -22,13 +22,25 @@ export async function createSequence(figure) {
   figure.style.aspectRatio = `${info.width} / ${info.height}`;
   figure.replaceChildren(canvas);
 
-  let drawn = -1;
-  return (progress) => {
+  let drawn = -1, from = -1, since = 0;
+  return (progress, dissolve) => {
     let i = Math.round(Math.min(1, Math.max(0, progress)) * (frames.length - 1));
     while (i > 0 && !frames[i].complete) i--;      // still loading: hold the last frame we have
-    if (i === drawn) return;
+    const now = performance.now();
+    if (dissolve && drawn >= 0 && i !== drawn) { from = drawn; since = now; }
+    const mix = from < 0 ? 1 : Math.min((now - since) / 450, 1);
+    if (i === drawn && from < 0) return;
     drawn = i;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
+    if (mix < 1) {
+      ctx.globalAlpha = 1 - mix;
+      ctx.drawImage(frames[from], 0, 0);
+      ctx.globalCompositeOperation = "lighter";
+      ctx.globalAlpha = mix;
+    }
     ctx.drawImage(frames[i], 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.globalCompositeOperation = "source-over";
+    if (mix >= 1) from = -1;
   };
 }
