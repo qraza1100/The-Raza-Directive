@@ -1,0 +1,22 @@
+{
+  "how_to_use": "In the Gemini chat 'Photorealistic Suit Portrait': choose Create videos, Portrait 9:16, then send 'Animate the last still picture (black sunglasses hanging on the collar) from this JSON:' followed by this file's brief.",
+  "brief": {
+    "camera": "locked tripod, no zoom, no push-in, no cuts, framing identical to the picture, head and both elbows always fully inside the frame",
+    "face": "cold stone face the whole time, lips closed and flat, never smiles, never smirks, eyes on the lens",
+    "motion": "slow heavy deliberate, ease in and ease out, small holds between beats",
+    "beats": {
+      "0.0-1.0": "still, both hands in pockets, hard stare",
+      "1.0-2.0": "slow shoulder roll, upper body tilts clearly toward screen left",
+      "2.0-3.0": "right hand rises, thumb and index finger pinch the hinge of the clear glasses",
+      "3.0-4.0": "draws the glasses straight forward off the face, frame rigid and level, then lowers them",
+      "4.0-5.0": "slides the clear glasses into the inner chest pocket, hand comes out empty",
+      "5.0-6.0": "same hand pinches the black sunglasses at the collar and pulls them free",
+      "6.0-7.0": "one wrist flick opens both arms, lenses solid black the whole time",
+      "7.0-8.0": "slides the sunglasses onto his face, one smooth push at the bridge with one finger",
+      "8.0-9.0": "upper body tilts clearly toward screen right, chin drops slightly",
+      "9.0-10.0": "hand returns to trouser pocket, holds perfectly still"
+    },
+    "hands": "anatomically correct, five fingers, natural grip, no morphing",
+    "never": ["smile", "smirk", "transparent sunglasses lenses", "glasses bending or changing shape", "objects appearing from nowhere", "talking", "text"]
+  }
+}

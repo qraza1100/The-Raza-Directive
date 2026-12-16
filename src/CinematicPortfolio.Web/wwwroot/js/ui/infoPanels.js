@@ -23,9 +23,10 @@ export class InfoPanels {
 
     // Build hotspot DOM
     this.hotspots = this.anchors.map((a) => {
-      const el = document.createElement("div");
+      const el = document.createElement("button");
+      el.type = "button";
       el.className = "hotspot hidden";
-      el.innerHTML = `<div class="ring"></div><div class="tag">${a.label}</div>`;
+      el.innerHTML = `<span class="ring"></span><span class="tag">${a.label}</span>`;
       el.addEventListener("click", () => this.openDossier(a.key));
       this.container.appendChild(el);
       return { el, anchor: a };
@@ -64,8 +65,16 @@ export class InfoPanels {
     this.dBody.innerHTML = html.body;
     this.dBody.scrollTop = 0;
     this.dossier.classList.add("open");
+    this.dossier.inert = false;
+    this._opener = document.activeElement;
+    document.getElementById("dossier-close").focus({ preventScroll: true });
   }
-  closeDossier() { this.dossier.classList.remove("open"); }
+  closeDossier() {
+    if (!this.dossier.classList.contains("open")) return;
+    this.dossier.classList.remove("open");
+    this.dossier.inert = true;
+    this._opener?.focus?.({ preventScroll: true });
+  }
 
   _esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 

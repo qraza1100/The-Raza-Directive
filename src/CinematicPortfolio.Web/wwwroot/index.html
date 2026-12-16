@@ -3,98 +3,168 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Syed Qaim Raza — Full-Stack Software Developer</title>
-  <meta name="description" content="Syed Qaim Raza — Full-stack software developer specializing in .NET 9, Angular, high-throughput automation, and application security. Karachi, Pakistan." />
+  <title>Syed Qaim Raza - Full-Stack Software Developer</title>
+  <meta name="description" content="Syed Qaim Raza is a full-stack software developer in Karachi working in .NET 9, Angular, automation and application security." />
   <meta name="author" content="Syed Qaim Raza" />
-  <meta property="og:title" content="Syed Qaim Raza — Full-Stack Software Developer" />
-  <meta property="og:description" content=".NET 9 · Angular · Automation & Security. Enterprise migrations, Selenium data pipelines, and secure production applications." />
+  <meta property="og:title" content="Syed Qaim Raza - Full-Stack Software Developer" />
+  <meta property="og:description" content=".NET 9, Angular, automation and security. Enterprise migrations, data pipelines and shipped production apps." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#06090d" />
-  <link rel="preload" href="assets/fonts/rajdhani-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/standard.css" />
+  <meta name="theme-color" content="#070409" />
+  <link rel="icon" href="assets/poster/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/poster/backdrop.webp" as="image" />
+  <link rel="stylesheet" href="css/landing.css" />
 </head>
-<body class="standard">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-  <header class="topbar">
-    <div class="brand">
-      <span class="cs">RAZA</span>
-      <span class="nm">Syed Qaim Raza</span>
-    </div>
-    <nav>
-      <a class="navlink" href="#skills">Skills</a>
-      <a class="navlink" href="#experience">Experience</a>
-      <a class="navlink" href="#projects">Projects</a>
-      <a class="navlink" href="#contact">Contact</a>
-      <a class="cine-btn" href="cinematic.html">▶ Cinematic Mode</a>
+  <!-- fixed poster stage: backdrop, smoke, giant name, subject -->
+  <div class="stage" aria-hidden="true">
+    <div class="layer backdrop" data-depth="6"></div>
+    <div class="layer haze a"></div>
+    <div class="layer wordmark" data-depth="12">RAZA</div>
+    <div class="layer figure" data-depth="22"></div>
+    <div class="layer haze b"></div>
+    <div class="layer shade"></div>
+  </div>
+
+  <header class="nav glass">
+    <a class="logo" href="#top">Raza<i>.</i></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#journey">Journey</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+      <a class="film-link" href="cinematic.html">3D Film</a>
     </nav>
   </header>
 
-  <main class="standard-main">
-    <div class="wrap">
+  <main id="main">
 
-      <!-- HERO (static for SEO) -->
-      <section class="hero">
-        <p class="eyebrow">FLIGHT OPS · SOFTWARE ENGINEERING</p>
-        <h1>Syed Qaim<br>Raza</h1>
-        <p class="role">Full-Stack Software Developer <small>· .NET · Angular · Automation & Security</small></p>
-        <p class="lede">Full-stack developer with 2+ years building enterprise .NET applications, Angular front ends, and high-throughput automation systems. Led a 5,000+ line migration from ASP.NET 5 to .NET 9 and engineered Selenium data pipelines for the IATA aviation portal — with hands-on AppSec across the OWASP Top 10.</p>
-        <div class="cta-row">
-          <a class="btn primary" href="cinematic.html">Launch Cinematic Experience</a>
-          <a class="btn" href="#projects">View Projects</a>
-          <a class="btn" id="cv-github" href="https://github.com/qraza1100" target="_blank" rel="noopener">GitHub ↗</a>
+    <section class="hero" id="top" data-frame="hero">
+      <div class="screen">
+      <div class="hero-copy">
+        <p class="kicker"><b>01</b> Full-stack &amp; security developer</p>
+        <h1>
+          <span>Building</span>
+          <span><em>secure</em> systems</span>
+          <span>that ship<i>.</i></span>
+        </h1>
+        <p class="intro"><strong>I'm Syed Qaim Raza.</strong> .NET and Angular developer in Karachi, building enterprise apps, automation pipelines and the security around them.</p>
+        <div class="actions">
+          <a class="btn solid" href="#work">Explore work <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="cinematic.html">Play the 3D film</a>
         </div>
-        <div class="stats" id="stats" aria-label="Key metrics"></div>
-      </section>
-
-      <!-- SKILLS -->
-      <section class="section" id="skills">
-        <div class="section-head"><span class="idx">01</span><h2>Systems &amp; Capabilities</h2><span class="rule"></span></div>
-        <div class="skill-grid" id="skill-grid"></div>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section class="section" id="experience">
-        <div class="section-head"><span class="idx">02</span><h2>Service Record</h2><span class="rule"></span></div>
-        <div class="xp" id="xp"></div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section class="section" id="projects">
-        <div class="section-head"><span class="idx">03</span><h2>Mission Log</h2><span class="rule"></span></div>
-        <div class="proj-grid" id="proj-grid"></div>
-      </section>
-
-      <!-- EDUCATION + TIMELINE -->
-      <section class="section" id="education">
-        <div class="section-head"><span class="idx">04</span><h2>Training &amp; Timeline</h2><span class="rule"></span></div>
-        <div class="two-col">
-          <div>
-            <div id="edu"></div>
-            <div id="certs" style="margin-top:1.2rem"></div>
-          </div>
-          <div class="panel bracket" style="padding:1.3rem 1.4rem">
-            <p class="eyebrow" style="margin-bottom:1rem">CAREER FLIGHT PATH</p>
-            <div class="tl" id="timeline"></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTACT -->
-      <section class="section" id="contact">
-        <div class="section-head"><span class="idx">05</span><h2>Establish Contact</h2><span class="rule"></span></div>
-        <div class="contact-grid" id="contact-grid"></div>
-      </section>
-
-    </div>
-
-    <footer class="foot">
-      <div class="wrap" style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:0.6rem">
-        <span class="mono">© <span id="yr"></span> SYED QAIM RAZA · KARACHI, PK</span>
-        <span class="mono">BUILT WITH ASP.NET CORE 9 · THREE.JS · GSAP</span>
+        <dl class="stats">
+          <div><dt>Years building</dt><dd>2<i>+</i></dd></div>
+          <div><dt>Shipped projects</dt><dd>12<i>+</i></dd></div>
+          <div><dt>Lines moved to .NET 9</dt><dd>5,000<i>+</i></dd></div>
+        </dl>
       </div>
-    </footer>
+      <p class="hint hint-scroll">Scroll to discover</p>
+      <p class="hint hint-cursor">Move your cursor. Change the frame.</p>
+      </div>
+    </section>
+
+    <section class="screen about" id="about" data-frame="about">
+      <p class="kicker"><b>02</b> The person behind the systems</p>
+      <h2>Careful code, <span>quick instinct</span><i>.</i></h2>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="lead">I turn tangled workflows into software <span>people can rely on.</span></p>
+          <p>At Quality Aviation I moved a core enterprise application from ASP.NET 5 to .NET 9 and built Selenium pipelines that pull live data from the IATA aviation portal.</p>
+          <p>Outside work I ship client products end to end, and I test my own applications the way an attacker would, against the OWASP Top 10.</p>
+          <a class="text-link" href="#journey">The journey so far <span aria-hidden="true">↗</span></a>
+          <p class="status">Open to collaboration, in Karachi and remote</p>
+        </div>
+        <div class="console glass" data-strengths></div>
+      </div>
+      <ul class="strip">
+        <li>Databases → APIs → Products → Security</li>
+        <li>2+ years / .NET</li>
+        <li>OWASP Top 10 / AppSec</li>
+      </ul>
+    </section>
+
+    <section class="rail" id="work" data-frame="work">
+      <div class="rail-pin">
+        <div class="rail-head">
+          <p class="kicker"><b>03</b> Selected work</p>
+          <h2>Shipped, <span>not just sketched</span><i>.</i></h2>
+          <p class="drag-hint"><span aria-hidden="true">↔</span> Scroll or drag to explore</p>
+        </div>
+        <div class="rail-track" id="work-track"></div>
+        <a class="btn archive" href="https://github.com/qraza1100" target="_blank" rel="noopener">Browse the code on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="screen journey" id="journey" data-frame="journey">
+      <p class="kicker"><b>04</b> The journey, 2022 to now</p>
+      <h2>Built in layers. <span>Still climbing</span><i>.</i></h2>
+      <div class="timeline">
+        <div class="tl-filters" role="group" aria-label="Filter the timeline">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="work" aria-pressed="false">Work experience</button>
+          <button type="button" data-filter="education" aria-pressed="false">Education</button>
+        </div>
+        <ol class="tl-list" id="tl-list"></ol>
+      </div>
+    </section>
+
+    <section class="screen toolkit" id="toolkit" data-frame="toolkit">
+      <p class="kicker"><b>05</b> The engineering toolkit</p>
+      <h2>Fluent across <span>the stack</span><i>.</i></h2>
+      <div class="kit glass">
+        <div class="kit-tabs" role="tablist" aria-orientation="vertical" aria-label="Skill groups"></div>
+        <div class="kit-panels"></div>
+        <p class="kit-foot">Tools change. Fundamentals stay.</p>
+      </div>
+    </section>
+
+    <section class="screen credentials" id="credentials" data-frame="credentials">
+      <p class="kicker"><b>06</b> Continuous learning</p>
+      <h2>Curiosity, <span>on the record</span><i>.</i></h2>
+      <p class="drag-hint"><span aria-hidden="true">↔</span> Drag, click or use the arrow keys</p>
+      <div class="coverflow" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Certifications and education">
+        <ul class="cf-track" id="cf-track"></ul>
+        <div class="cf-controls">
+          <button type="button" class="cf-prev" aria-label="Previous record">←</button>
+          <div class="cf-dots"></div>
+          <button type="button" class="cf-next" aria-label="Next record">→</button>
+        </div>
+        <p class="cf-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="screen contact" id="contact" data-frame="contact">
+      <div class="contact-copy">
+        <p class="kicker"><b>07</b> The next chapter</p>
+        <h2><span>Got a system?</span> <em>Let's ship it</em> <span>properly<i>.</i></span></h2>
+        <p>A new product, a migration that has stalled, or an app that needs a security pass. Tell me what you have in mind.</p>
+        <p class="mail-row"><a id="mail-link" href="#"></a> <button type="button" class="ct-copy">Copy</button></p>
+        <ul class="links" id="contact-links"></ul>
+      </div>
+      <form class="ct-form glass" novalidate>
+        <p class="form-title">Start a conversation</p>
+        <label><span><b>01</b> Your name</span><input name="name" autocomplete="name" placeholder="How should I call you?" /></label>
+        <label><span><b>02</b> Email address</span><input name="email" type="email" autocomplete="email" placeholder="you@company.com" /></label>
+        <label><span><b>03</b> What's on your mind?</span><textarea name="message" rows="3" placeholder="Tell me a little about your idea..."></textarea></label>
+        <button type="submit" class="btn solid wide">Let's make it happen</button>
+        <p class="ct-note" aria-live="polite">Opens a draft in your email app. Nothing is sent from this page.</p>
+      </form>
+      <footer>
+        <a class="logo" href="#top">Raza<i>.</i></a>
+        <span>© <span id="yr">2026</span> Syed Qaim Raza</span>
+        <span>Built with intent in Karachi</span>
+      </footer>
+    </section>
+
   </main>
 
-  <script type="module" src="js/main-standard.js"></script>
+  <noscript><p class="noscript">Enable JavaScript to see projects, timeline and contact details, or visit github.com/qraza1100.</p></noscript>
+  <script type="module" src="js/landing/main.js"></script>
 </body>
 </html>

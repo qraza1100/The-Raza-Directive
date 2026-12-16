@@ -234,27 +234,35 @@ export class Props {
     grp.position.copy(pos); grp.rotation.y = rotY;
 
     // Frame
+    const red = 0xff2a36;   // the site's poster red (css/poster.css)
     const frame = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 1.9),
-      new THREE.MeshBasicMaterial({ color: COL.cyan, transparent: true, opacity: 0.06, side: THREE.DoubleSide }));
+      new THREE.MeshBasicMaterial({ color: red, transparent: true, opacity: 0.06, side: THREE.DoubleSide }));
     grp.add(frame);
     const border = new THREE.LineSegments(
       new THREE.EdgesGeometry(new THREE.PlaneGeometry(3.0, 1.9)),
-      new THREE.LineBasicMaterial({ color: COL.cyan, transparent: true, opacity: 0.7 })
+      new THREE.LineBasicMaterial({ color: red, transparent: true, opacity: 0.7 })
     );
     grp.add(border);
 
-    // Canvas label
+    // Canvas label (redrawn once the web fonts have arrived)
     const s = screenCanvas(512, 320);
     const { ctx } = s;
-    ctx.clearRect(0, 0, 512, 320);
-    ctx.fillStyle = "rgba(6,20,26,0.55)"; ctx.fillRect(0, 0, 512, 320);
-    ctx.fillStyle = "#58c8d6"; ctx.font = "26px 'Share Tech Mono', monospace";
-    ctx.fillText("◢ " + key.toUpperCase(), 26, 54);
-    ctx.fillStyle = "#e8b23a"; ctx.font = "700 54px 'Rajdhani', sans-serif";
-    ctx.fillText(label, 26, 130);
-    ctx.strokeStyle = "rgba(88,200,214,0.5)"; ctx.beginPath(); ctx.moveTo(26, 150); ctx.lineTo(380, 150); ctx.stroke();
-    ctx.fillStyle = "#8ea3b0"; ctx.font = "22px 'Share Tech Mono', monospace";
-    ctx.fillText("TAP MARKER TO OPEN DOSSIER", 26, 196);
+    const draw = () => {
+      ctx.clearRect(0, 0, 512, 320);
+      ctx.fillStyle = "rgba(14,7,18,0.82)"; ctx.fillRect(0, 0, 512, 320);
+      ctx.fillStyle = "#ff2a36"; ctx.fillRect(0, 0, 512, 5);
+      ctx.fillStyle = "#ff5470"; ctx.font = "700 24px 'Source Sans 3', sans-serif";
+      ctx.fillText(key.toUpperCase(), 30, 68);
+      ctx.fillStyle = "#f5eff0"; ctx.font = "700 54px 'Source Serif 4', serif";
+      ctx.fillText(label.charAt(0) + label.slice(1).toLowerCase() + ".", 30, 152, 452);
+      ctx.fillStyle = "rgba(255,255,255,0.18)"; ctx.fillRect(30, 188, 452, 2);
+      ctx.fillStyle = "#c3b8bd"; ctx.font = "600 23px 'Source Sans 3', sans-serif";
+      ctx.fillText("Select the marker to open", 30, 238);
+      s.tex.needsUpdate = true;
+    };
+    draw();
+    Promise.all(["700 54px 'Source Serif 4'", "700 24px 'Source Sans 3'", "600 23px 'Source Sans 3'"]
+      .map((f) => document.fonts.load(f))).then(draw, () => {});
     s.mat.transparent = true; s.mat.opacity = 0.92; s.mat.depthWrite = false;
     const face = new THREE.Mesh(new THREE.PlaneGeometry(2.9, 1.82), s.mat);
     face.position.z = 0.01; grp.add(face);

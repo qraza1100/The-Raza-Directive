@@ -24,6 +24,11 @@
     { "value": "12+", "label": "Shipped Projects" },
     { "value": "10", "label": "OWASP Top 10 Mapped" }
   ],
+  "strengths": [
+    { "title": "Build the product", "text": "From Figma or a blank page to a deployed app: responsive front ends, REST APIs and the database behind them.", "stack": ["Angular", "Next.js", "ASP.NET Core", "PostgreSQL"] },
+    { "title": "Engineer the foundation", "text": "Migrations, data pipelines, distributed workers and backup strategies that keep production dependable.", "stack": [".NET 9", "Selenium", "Node.js", "SQL Server"] },
+    { "title": "Harden it", "text": "Security assessments mapped to the OWASP Top 10, with findings written up so they can be fixed.", "stack": ["Burp Suite", "OWASP ZAP", "DAST", "OAuth2 / JWT"] }
+  ],
   "skills": [
     {
       "group": "Languages & Frameworks",
@@ -109,6 +114,7 @@
   "projects": [
     {
       "name": "HnH Store",
+      "highlight": { "value": "End to end", "label": "Catalogue to WhatsApp checkout" },
       "kind": "Full-Stack E-Commerce Platform",
       "tag": "Client Project",
       "stack": ["Angular 18", "Neon PostgreSQL", "VPS"],
@@ -119,6 +125,7 @@
     },
     {
       "name": "Insight Flow",
+      "highlight": { "value": "Cited answers", "label": "Retrieval over your PDFs" },
       "kind": "RAG Document Intelligence Platform",
       "tag": "Client Project",
       "stack": ["Python", "FastAPI", "FastEmbed", "Groq LLM"],
@@ -130,6 +137,7 @@
     },
     {
       "name": "DRM Infrastructure",
+      "highlight": { "value": "3 roles", "label": "Tiered access on AWS" },
       "kind": "AWS Cloud Platform",
       "tag": "Freelance",
       "stack": ["AWS EC2", "S3", "PostgreSQL"],
@@ -140,6 +148,7 @@
     },
     {
       "name": "Repository Management System",
+      "highlight": { "value": "Chunked sync", "label": "Stream-based push and pull" },
       "kind": "Stream-based Sync & Backup",
       "tag": "Quality Aviation",
       "stack": ["C#", ".NET", "REST"],
@@ -150,6 +159,7 @@
     },
     {
       "name": "Febila Ticketing System",
+      "highlight": { "value": "Figma to live", "label": "Deployed on every push" },
       "kind": "UI Engineering",
       "tag": "Freelance",
       "stack": ["Vite", "CI/CD", "Vercel"],
@@ -161,6 +171,7 @@
     },
     {
       "name": "Vulnerability Scanner (MCP)",
+      "highlight": { "value": "Live CVEs", "label": "Nmap and Burp Suite, one server" },
       "kind": "Security Tooling",
       "tag": "Independent",
       "stack": ["Nmap", "Burp Suite", "MCP"],
@@ -171,6 +182,7 @@
     },
     {
       "name": "Q&R Nexus",
+      "highlight": { "value": "20-day view", "label": "ML forecast over live streams" },
       "kind": "Low-Latency Trading Backend",
       "tag": "Semester Project",
       "stack": ["C++ Drogon", "Next.js", "WebSocket", "ML"],
@@ -181,6 +193,7 @@
     },
     {
       "name": "Additional Systems",
+      "highlight": { "value": "C to MAUI", "label": "Desktop, mobile and engines" },
       "kind": "Independent & Academic",
       "tag": "Selected",
       "stack": [".NET MAUI", "FastAPI", "SDL3"],

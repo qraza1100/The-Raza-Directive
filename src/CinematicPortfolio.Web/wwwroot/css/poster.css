@@ -1,0 +1,40 @@
+/* Shared "movie poster" theme: type, colour and the glass card, used by the landing page and the film's UI. */
+
+@font-face { font-family: "Source Serif 4"; font-weight: 400; font-display: swap; src: url("../assets/fonts/source-serif-4-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 600; font-display: swap; src: url("../assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 700; font-display: swap; src: url("../assets/fonts/source-serif-4-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 400; font-display: swap; src: url("../assets/fonts/source-sans-3-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 600; font-display: swap; src: url("../assets/fonts/source-sans-3-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 700; font-display: swap; src: url("../assets/fonts/source-sans-3-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --night: #070409;
+  --ink: #f5eff0;
+  --muted: #c3b8bd;
+  --dim: #94888f;
+  --red: #e0101e;        /* solid fills: white text passes AA on it */
+  --red-line: #ff2a36;
+  --ember: #ff5236;
+  --rose: #ff5470;
+  --ice: #c8d2ee;        /* second half of section headlines */
+  --line: rgba(255, 255, 255, 0.13);
+  --line-strong: rgba(255, 255, 255, 0.28);
+  --glass: linear-gradient(165deg, rgba(34, 18, 38, 0.62), rgba(10, 7, 14, 0.76));
+  --radius: 14px;
+  --radius-sm: 6px;
+  --serif: "Source Serif 4", "Georgia", serif;
+  --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  backdrop-filter: blur(14px) saturate(120%);
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 24px 60px rgba(4, 0, 6, 0.45);
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass { background: #140d17; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
